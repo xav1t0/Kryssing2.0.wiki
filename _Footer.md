@@ -1,0 +1,1 @@
+![](https://github.com/xav1t0/Kryssing2.0/blob/main/letras_SinFondo.png)
