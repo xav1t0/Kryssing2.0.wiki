@@ -23,6 +23,9 @@
 * **Salida de la Cueva**:
 ![](https://github.com/xav1t0/Kryssing2.0/blob/main/Concept%20Arts/SalidaCueva_Concept.png)
 
-* **Introducción del Juego**:
+* **Fondo de la Introducción del Juego**:
 ![](https://github.com/xav1t0/Kryssing2.0/blob/main/Concept%20Arts/Mockup_Intro.png)
+
+* **Introducción del Juego**:
+![](https://github.com/xav1t0/Kryssing2.0/blob/main/Concept%20Arts/Mockup_Inicio2.png)
 
